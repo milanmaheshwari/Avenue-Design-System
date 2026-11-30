@@ -21,6 +21,14 @@ import { CategoryCardPage } from './pages/components/CategoryCardPage';
 import { EventCardPage } from './pages/components/EventCardPage';
 import { LogoPage } from './pages/components/LogoPage';
 import { TopbarPage } from './pages/components/TopbarPage';
+import { EventDetailsTemplatePage } from './pages/templates/EventDetailsTemplatePage';
+import { OrganiserTemplatePage } from './pages/templates/OrganiserTemplatePage';
+import { CheckoutTemplatePage } from './pages/templates/CheckoutTemplatePage';
+import { BookingSuccessTemplatePage } from './pages/templates/BookingSuccessTemplatePage';
+import { MyEventsTemplatePage } from './pages/templates/MyEventsTemplatePage';
+import { ProfileTemplatePage } from './pages/templates/ProfileTemplatePage';
+import { DiscoveryPageTemplatePage } from './pages/templates/DiscoveryPageTemplatePage';
+import { HomePageTemplatePage } from './pages/templates/HomePageTemplatePage';
 
 /**
  * Simple routing for documentation pages
@@ -70,6 +78,22 @@ export const App: React.FC = () => {
         return <LogoPage />;
       case '/components/topbar':
         return <TopbarPage />;
+      case '/templates/my-events':
+        return <MyEventsTemplatePage />;
+      case '/templates/profile':
+        return <ProfileTemplatePage />;
+      case '/templates/booking-success':
+        return <BookingSuccessTemplatePage />;
+      case '/templates/checkout':
+        return <CheckoutTemplatePage />;
+      case '/templates/organiser-page':
+        return <OrganiserTemplatePage />;
+      case '/templates/event-details':
+        return <EventDetailsTemplatePage />;
+      case '/templates/discovery-page':
+        return <DiscoveryPageTemplatePage />;
+      case '/templates/home-page':
+        return <HomePageTemplatePage />;
       case '/foundations/colors':
         return <ColorsPage />;
       case '/foundations/typography':

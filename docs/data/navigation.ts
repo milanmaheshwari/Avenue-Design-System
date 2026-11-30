@@ -36,4 +36,17 @@ export const navigation: NavCategory[] = [
       { title: 'Topbar', href: '/components/topbar' },
     ],
   },
+  {
+    title: 'Templates',
+    items: [
+      { title: 'Home Page', href: '/templates/home-page' },
+      { title: 'Discovery Page', href: '/templates/discovery-page' },
+      { title: 'Event Details', href: '/templates/event-details' },
+      { title: 'Organiser Page', href: '/templates/organiser-page' },
+      { title: 'Checkout', href: '/templates/checkout' },
+      { title: 'Booking Success', href: '/templates/booking-success' },
+      { title: 'My Events', href: '/templates/my-events' },
+      { title: 'Profile', href: '/templates/profile' },
+    ],
+  },
 ];
